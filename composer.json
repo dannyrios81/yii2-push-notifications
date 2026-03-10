@@ -1,0 +1,30 @@
+{
+    "name": "iguazoft/yii2-push-notifications",
+    "description": "Web Push Notifications for Yii2 — VAPID-based push with Service Worker support",
+    "type": "yii2-extension",
+    "keywords": ["yii2", "push-notifications", "web-push", "vapid", "service-worker"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "iguazoft",
+            "homepage": "https://github.com/iguazoft"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "yiisoft/yii2": "~2.0",
+        "minishlink/web-push": "^8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "iguazoft\\push\\": "src/"
+        }
+    },
+    "extra": {
+        "bootstrap": "iguazoft\\push\\PushNotifications"
+    },
+    "minimum-stability": "stable"
+}
